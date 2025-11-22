@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@media print {
+    /* Ocultar todo lo que NO sea la orden */
+    .no-print {
+      display: none !important;
+    }
+    
+    /* Ocultar elementos comunes */
+    header, nav, footer {
+      display: none !important;
+    }
+    
+    /* Ajustar el body */
+    body {
+      background: white !important;
+    }
+    
+    /* La orden ocupa todo el ancho al imprimir */
+    .print-order {
+      width: 100% !important;
+      max-width: 100% !important;
+      margin: 0 !important;
+      padding: 20px !important;
+    }
+  }
